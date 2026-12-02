@@ -37,6 +37,11 @@
 
 ---
 
+# Final Dashboard View 
+<img src="https://github.com/neeldhameliya77-create/hospital-management-/blob/main/Hospital%20Data%20Analysis%20Dashboard.png?raw=true" alt="Dashboard Image">
+
+---
+
 # 1️⃣ Introduction
 
 Healthcare organizations generate large amounts of data every day, including patient records, hospital admissions, treatment information, billing details, insurance information, and medication records.
